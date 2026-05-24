@@ -1,0 +1,60 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* LIGHT MODE */
+.light {
+  background-color: #f5f5f5;
+  color: #222;
+  min-height: 100vh;
+}
+
+/* DARK MODE */
+.dark {
+  background-color: #121212;
+  color: white;
+  min-height: 100vh;
+}
+
+/* Make all sections respond */
+.dark section,
+.dark .profile,
+.dark .about,
+.dark .project-card,
+.dark .header {
+  background-color: #1e1e1e;
+  color: white;
+}
+
+/* Navbar in dark mode */
+.dark .navbar {
+  background-color: black;
+}
+
+/* Footer in dark mode */
+.dark .footer {
+  background-color: black;
+}
+
+/* Theme Button */
+.theme-btn {
+  position: fixed;
+  top: 15px;
+  left: 15px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  z-index: 1000;
+}
+
+/* General Section Padding */
+section {
+  padding: 40px 20px;
+}

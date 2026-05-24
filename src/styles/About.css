@@ -1,0 +1,20 @@
+.about {
+
+  margin: 20px;
+  padding: 30px;
+  border-radius: 10px;
+}
+
+.about button {
+  margin-top: 15px;
+  padding: 10px 15px;
+  border: none;
+  background-color: #222;
+  color: white;
+  cursor: pointer;
+}
+
+.about ul {
+  margin-top: 20px;
+  padding-left: 20px;
+}
